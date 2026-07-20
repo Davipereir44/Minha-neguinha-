@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para minha Neguinhaa 💙</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+
+min-height:100vh;
+background:linear-gradient(180deg,#87ceeb,#0047ab);
+color:white;
+text-align:center;
+overflow-x:hidden;
+
+}
+
+
+.container{
+
+padding:25px;
+
+}
+
+
+h1{
+
+font-size:48px;
+margin-top:40px;
+text-shadow:0 0 20px white;
+animation:entrada 2s;
+
+}
+
+
+h2{
+
+margin-bottom:20px;
+
+}
+
+
+p{
+
+font-size:20px;
+line-height:1.7;
+
+}
+
+
+.card{
+
+max-width:750px;
+margin:35px auto;
+padding:30px;
+background:rgba(255,255,255,.18);
+border-radius:30px;
+backdrop-filter:blur(10px);
+box-shadow:0 0 25px #ffffff55;
+
+}
+
+
+button{
+
+background:white;
+color:#005bea;
+border:0;
+padding:15px 35px;
+border-radius:50px;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+
+}
+
+
+button:hover{
+
+transform:scale(1.1);
+
+}
+
+
+.carta{
+
+display:none;
+background:white;
+color:#333;
+padding:25px;
+margin-top:25px;
+border-radius:25px;
+
+}
+
+
+.frase{
+
+font-size:24px;
+font-style:italic;
+margin:20px;
+
+}
+
+
+.emoji{
+
+position:fixed;
+top:-30px;
+font-size:30px;
+animation:cair linear forwards;
+
+}
+
+
+
+@keyframes cair{
+
+to{
+
+transform:translateY(110vh) rotate(360deg);
+
+}
+
+}
+
+
+@keyframes entrada{
+
+from{
+
+opacity:0;
+transform:scale(.5);
+
+}
+
+to{
+
+opacity:1;
+transform:scale(1);
+
+}
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>
+Para minha Neguinhaa 💙
+</h1>
+
+
+<p class="frase">
+Um cantinho feito especialmente para você ✨
+</p>
+
+
+
+<div class="card">
+
+<h2>💙 Um pouco sobre nós</h2>
+
+<p>
+
+Neguinhaa, esse site foi feito para guardar um pedacinho da nossa história.
+
+<br><br>
+
+Mesmo que a vida passe rápido, existem momentos que ficam guardados para sempre.
+
+<br><br>
+
+Quero que você saiba que você é uma pessoa muito especial para mim.
+
+</p>
+
+</div>
+<div class="card">
+
+<h2>💌 Carta para você</h2>
+
+<button onclick="abrirCarta()">
+Abrir carta ❤️
+</button>
+
+
+<div class="carta" id="carta">
+
+<p>
+
+Neguinhaa 💙
+
+<br><br>
+
+Eu quero que você saiba o quanto você é importante para mim.
+
+<br><br>
+
+Nossa história começou em 2022, quando a gente se conheceu, brincava juntos e começou a criar nossas primeiras lembranças.
+
+<br><br>
+
+Em 2023 a gente continuou se falando pessoalmente, brincando e criando uma conexão especial.
+
+<br><br>
+
+Em 2024 tivemos um momento muito importante: nossa primeira vez juntos no aniversário do Levi.
+
+<br><br>
+
+Em 2025 nossa história ficou ainda mais próxima, com mais conversas e mais momentos especiais.
+
+<br><br>
+
+Em 2026 aconteceu nosso primeiro beijinho e começou uma nova fase da nossa história.
+
+<br><br>
+
+Eu quero sempre tentar fazer o meu máximo para ver você feliz, cuidar de você e estar ao seu lado.
+
+<br><br>
+
+Eu sei que não sou perfeito, mas todos os dias vou tentar ser uma pessoa melhor e valorizar cada momento com você.
+
+<br><br>
+
+Obrigado por existir e por fazer parte da minha vida, Neguinhaa. 💙✨
+
+</p>
+
+</div>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>⏳ Nosso tempo juntos</h2>
+
+<p id="contador">
+
+Calculando...
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h2>📖 Nossa linha do tempo</h2>
+
+<p>
+
+🌱 <b>2022</b>
+
+<br>
+
+O começo da nossa história.
+
+<br><br>
+
+✨ <b>2023</b>
+
+<br>
+
+Conversas, brincadeiras e momentos juntos.
+
+<br><br>
+
+🎉 <b>2024</b>
+
+<br>
+
+Primeira vez juntos no aniversário do Levi.
+
+<br><br>
+
+💬 <b>2025</b>
+
+<br>
+
+Mais proximidade e uma conexão maior.
+
+<br><br>
+
+💙 <b>2026</b>
+
+<br>
+
+Nosso primeiro beijinho e uma nova fase.
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h2>⭐ Coisas que a Neguinhaa ama</h2>
+
+<p>
+
+💙 Cor favorita: Azul
+
+<br><br>
+
+🎤 Cantor favorito: Henrique e Juliano
+
+<br><br>
+
+🍕 Comida favorita: Pizza
+
+<br><br>
+
+🎬 Filme favorito: Tinker Bell
+
+<br><br>
+
+🐰 Desenho favorito: Looney Tunes
+
+<br><br>
+
+🧛 Série que assiste: Diário de Vampiro
+
+<br><br>
+
+🎂 Aniversário: 09/11/2009
+
+</p>
+
+</div>
+<div class="card">
+
+<h2>💙 Motivos que fazem você ser especial</h2>
+
+<p>
+
+✨ Seu jeito de ser
+
+<br><br>
+
+😊 Seu sorriso
+
+<br><br>
+
+🦋 A forma como você torna momentos simples especiais
+
+<br><br>
+
+💙 Cada conversa e cada lembrança
+
+<br><br>
+
+⭐ A pessoa incrível que você é
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h2>🌙 Meu desejo para você</h2>
+
+<p>
+
+Neguinhaa, eu espero sempre conseguir ver você feliz.
+
+<br><br>
+
+Quero apoiar seus sonhos, estar do seu lado e fazer o possível para colocar um sorriso no seu rosto.
+
+<br><br>
+
+Que nunca faltem carinho, respeito e momentos bons para guardar.
+
+💙✨
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h2>🎁 Surpresa</h2>
+
+<button onclick="surpresa()">
+
+Clique aqui 💎
+
+</button>
+
+
+<p id="surpresa"></p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<p class="final">
+
+Neguinhaa 💙
+
+<br><br>
+
+Obrigado por fazer parte da minha história.
+
+<br><br>
+
+Você é muito especial para mim ✨
+
+</p>
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<script>
+
+
+function abrirCarta(){
+
+document.getElementById("carta").style.display="block";
+
+}
+
+
+
+
+
+function surpresa(){
+
+document.getElementById("surpresa").innerHTML=
+
+"Neguinhaa 💙✨ Eu vou sempre tentar dar o meu melhor para ver você feliz e mostrar o quanto você é importante para mim ❤️";
+
+}
+
+
+
+
+
+
+let inicio = new Date("2022-07-01T00:00:00");
+
+
+
+function atualizarContador(){
+
+
+let agora = new Date();
+
+let tempo = agora - inicio;
+
+
+let dias = Math.floor(
+tempo/(1000*60*60*24)
+);
+
+
+let horas = Math.floor(
+tempo/(1000*60*60)%24
+);
+
+
+let minutos = Math.floor(
+tempo/(1000*60)%60
+);
+
+
+let segundos = Math.floor(
+tempo/1000%60
+);
+
+
+
+document.getElementById("contador").innerHTML =
+
+"💙 Nossa história existe há:<br><br>" +
+
+dias + " dias, " +
+
+horas + " horas, " +
+
+minutos + " minutos e " +
+
+segundos + " segundos ✨";
+
+
+}
+
+
+
+setInterval(atualizarContador,1000);
+
+atualizarContador();
+
+
+
+
+
+
+let emojis = [
+
+"💙",
+"🦋",
+"✨",
+"⭐",
+"🌊",
+"💎"
+
+];
+
+
+
+setInterval(()=>{
+
+
+let e = document.createElement("div");
+
+
+e.className="emoji";
+
+
+e.innerHTML = emojis[Math.floor(Math.random()*emojis.length)];
+
+
+
+e.style.left = Math.random()*100+"vw";
+
+
+e.style.animationDuration =
+
+(3 + Math.random()*5)+"s";
+
+
+
+document.body.appendChild(e);
+
+
+
+setTimeout(()=>{
+
+e.remove();
+
+},8000);
+
+
+
+},300);
+
+
+
+</script>
+
+
+</body>
+
+</html>
